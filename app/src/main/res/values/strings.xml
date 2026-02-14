@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Real Madrid</string>
+    <string name="Site"> <u>realmadrid.com</u></string>
+    <string name="Stadium">Santiago Bernabeu</string>
+    <string name="details">Real Madrid is considered the best football team in the world, famous for its rich history and record 15 UEFA Champions League titles. Founded in 1902, the club is known for legendary players, a strong winning mentality, and global fan support, making it a true symbol of football greatness.</string>
+    <string name="Location">Madrid,Spain</string>
+</resources>

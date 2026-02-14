@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ريال مدريد</string>
+    <string name="Site"> <u>realmadrid.com</u></string>
+    <string name="Stadium">السنتياجو برنابيو</string>
+    <string name="details">يُعتبر ريال مدريد أفضل فريق كرة قدم في العالم، ويشتهر بتاريخه العريق ورقمه القياسي في عدد ألقاب دوري أبطال أوروبا (15 لقبًا). تأسس النادي عام 1902، ويشتهر بلاعبيه الأسطوريين، وعقليته القوية على الفوز، وجماهيره العالمية، مما يجعله رمزًا حقيقيًا لعظمة كرة القدم.</string>
+    <string name="Location">مدريد,اسبانيا</string>
+</resources>

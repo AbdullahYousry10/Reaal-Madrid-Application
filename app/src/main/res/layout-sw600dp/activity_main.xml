@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:layout_margin="10dp">
+
+    <ImageView
+        android:alpha="0.2"
+        android:src="@drawable/real_madrid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+    <ImageView
+
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/word"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/real_madrid_272x92"
+
+        />
+
+    <TextView
+        android:id="@+id/details"
+        app:layout_constraintTop_toBottomOf="@id/word"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/details"
+        android:textSize="80sp"
+        />
+    <TextView
+        android:layout_marginTop="40dp"
+        android:drawableStart="@drawable/outline_add_location_24"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Madrid,Spain"
+        app:layout_constraintTop_toBottomOf="@id/details"
+        android:textSize="75sp"
+        android:drawablePadding="15dp"
+        android:textColor="@color/black"
+        />
+    <TextView
+        android:id="@+id/site"
+        android:drawablePadding="8dp"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/outline_add_home_24"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Stadium"
+        app:layout_constraintTop_toBottomOf="@id/location"
+        android:textSize="75sp"
+        android:textColor="@color/black"
+        />
+
+
+
+    <TextView
+        android:drawablePadding="8dp"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/outline_android_cell_5_bar_24"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Site"
+        app:layout_constraintTop_toBottomOf="@id/site"
+        android:textSize="75sp"
+        android:textColor="@color/blue"
+        />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
